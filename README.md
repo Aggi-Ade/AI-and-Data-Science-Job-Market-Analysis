@@ -1,4 +1,7 @@
 # AI-and-Data-Science-Job-Market-Analysis
+
+![Image](https://github.com/user-attachments/assets/938b9d6f-07c7-4b85-9ca1-599ed254d5cd)
+
 The objective of this analysis is to provides comprehensive analysis of AI and data science salary trends, job market dynamics, and skill valuations across different countries, industries, and experience levels from 2020-2026.
 
 ## Business Questions Answered
