@@ -100,8 +100,8 @@ This repository features a data-driven analysis of the global AI and Data Scienc
 ### COMPENSATION BENCHMARKING
    - AI/ML Engineers: Budget $140-145k
    - Core Data Roles: Budget $110-115k
-   -  Business Analysts: Budget $115-120k
-   -   Review: Annually (market is stable but competitive)
+   - Business Analysts: Budget $115-120k
+   - Review: Annually (market is stable but competitive)
 
 ### COMPETITIVE POSITIONING
    - MNC Advantage: Leverage brand and resources
@@ -116,15 +116,15 @@ This repository features a data-driven analysis of the global AI and Data Scienc
    - Retention: Provide learning opportunities
 
 ### MARKET INTELLIGENCE
-   ├─ Technology Sector: Highest competition for talent
-   ├─ Emerging Demand: AI/ML roles growing fastest
-   ├─ Salary Stability: No major inflation expected
-   └─ Planning: Budget for skill premiums, not experience
+   - Technology Sector: Highest competition for talent
+   - Emerging Demand: AI/ML roles growing fastest
+   - Salary Stability: No major inflation expected
+   - Planning: Budget for skill premiums, not experience
 
 ### ORGANIZATIONAL STRUCTURE
-   ├─ Career Paths: Clear progression Entry→Mid→Senior
-   ├─ Salary Bands: 10-13% increase per level
-   ├─ Retention: Focus on skill development opportunities
-   └─ Culture: Emphasize learning and innovation
+   - Career Paths: Clear progression Entry→Mid→Senior
+   - Salary Bands: 10-13% increase per level
+   - Retention: Focus on skill development opportunities
+   - Culture: Emphasize learning and innovation
 
   
