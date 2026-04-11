@@ -64,115 +64,67 @@ This repository features a data-driven analysis of the global AI and Data Scienc
 # Actionable Recommendations
 ## CAREER STRATEGY
 
-1. SKILL DEVELOPMENT PRIORITY
-   ├─ Foundation: Python + SQL (baseline requirement)
-   ├─ Specialization: Deep Learning or Machine Learning
-   ├─ Complementary: Cloud computing
-   └─ Timeline: 6-12 months for specialization
+### SKILL DEVELOPMENT PRIORITY
+   - Foundation: Python + SQL (baseline requirement)
+   - Specialization: Deep Learning or Machine Learning
+   - Complementary: Cloud computing
+   - Timeline: 6-12 months for specialization
 
-2. COMPANY TARGETING
-   ├─ Highest Pay: MNC (consistent $5-8k premium)
-   ├─ Growth: Startups (equity potential)
-   ├─ Stability: Enterprise (balanced approach)
-   └─ Decision Factor: Career stage and priorities
+### COMPANY TARGETING
+   - Highest Pay: MNC (consistent $5-8k premium)
+   - Growth: Startups (equity potential)
+   - Stability: Enterprise (balanced approach)
+   - Decision Factor: Career stage and priorities
 
-3. ROLE SELECTION
-   ├─ Maximum Salary: AI Engineer or ML Engineer
-   ├─ Entry Point: Data Analyst → Data Scientist
-   ├─ Business Focus: Business Analyst (solid mid-tier)
-   └─ Progression: Aim for AI/ML specialization
+### ROLE SELECTION
+   - Maximum Salary: AI Engineer or ML Engineer
+   - Entry Point: Data Analyst → Data Scientist
+   - Business Focus: Business Analyst (solid mid-tier)
+   - Progression: Aim for AI/ML specialization
 
-4. GEOGRAPHIC CONSIDERATIONS
-   ├─ Salary Parity: Minimal geographic premium
-   ├─ Remote Work: Enables access to global opportunities
-   ├─ Cost of Living: Factor in local expenses
-   └─ Strategy: Target high-paying remote roles
+### GEOGRAPHIC CONSIDERATIONS
+   - Salary Parity: Minimal geographic premium
+   - Remote Work: Enables access to global opportunities
+   -  Cost of Living: Factor in local expenses
+   -   Strategy: Target high-paying remote roles
 
-5. EXPERIENCE LEVERAGE
-   ├─ Reality: Weak correlation with salary
-   ├─ Focus: Skills over years of experience
-   ├─ Negotiation: Emphasize specialized skills
-   └─ Career Moves: Strategic job changes for growth
+### EXPERIENCE LEVERAGE
+   - Reality: Weak correlation with salary
+   - Focus: Skills over years of experience
+   - Negotiation: Emphasize specialized skills
+   - Career Moves: Strategic job changes for growth
    
-   ## For Employers
+   # For Employers
    🏢 TALENT STRATEGY
 
-1. COMPENSATION BENCHMARKING
-   ├─ AI/ML Engineers: Budget $140-145k
-   ├─ Core Data Roles: Budget $110-115k
-   ├─ Business Analysts: Budget $115-120k
-   └─ Review: Annually (market is stable but competitive)
+### COMPENSATION BENCHMARKING
+   - AI/ML Engineers: Budget $140-145k
+   - Core Data Roles: Budget $110-115k
+   -  Business Analysts: Budget $115-120k
+   -   Review: Annually (market is stable but competitive)
 
-2. COMPETITIVE POSITIONING
-   ├─ MNC Advantage: Leverage brand and resources
-   ├─ Startup/Enterprise: Emphasize growth, culture, equity
-   ├─ Remote Options: Expand talent pool globally
-   └─ Differentiation: Non-salary benefits matter
+### COMPETITIVE POSITIONING
+   - MNC Advantage: Leverage brand and resources
+   - Startup/Enterprise: Emphasize growth, culture, equity
+   - Remote Options: Expand talent pool globally
+   - Differentiation: Non-salary benefits matter
 
-3. SKILLS-BASED HIRING
-   ├─ Priority: Deep Learning and ML skills
-   ├─ Assessment: Technical skills over years of experience
-   ├─ Training: Invest in upskilling existing talent
-   └─ Retention: Provide learning opportunities
+### SKILLS-BASED HIRING
+   - Priority: Deep Learning and ML skills
+   - Assessment: Technical skills over years of experience
+   - Training: Invest in upskilling existing talent
+   - Retention: Provide learning opportunities
 
-4. MARKET INTELLIGENCE
+### MARKET INTELLIGENCE
    ├─ Technology Sector: Highest competition for talent
    ├─ Emerging Demand: AI/ML roles growing fastest
    ├─ Salary Stability: No major inflation expected
    └─ Planning: Budget for skill premiums, not experience
 
-5. ORGANIZATIONAL STRUCTURE
+### ORGANIZATIONAL STRUCTURE
    ├─ Career Paths: Clear progression Entry→Mid→Senior
    ├─ Salary Bands: 10-13% increase per level
    ├─ Retention: Focus on skill development opportunities
    └─ Culture: Emphasize learning and innovation
 
-   ## For Educators
-   🎓 CURRICULUM STRATEGY
-
-1. SKILLS PRIORITIZATION
-   ├─ Core Foundation (All Programs):
-   │   ├─ Python programming
-   │   ├─ SQL and databases
-   │   └─ Statistics and mathematics
-   │
-   ├─ Specialization Tracks:
-   │   ├─ AI/ML Track: Deep Learning, ML algorithms
-   │   ├─ Data Engineering: Cloud, big data tools
-   │   └─ Business Analytics: Domain knowledge, communication
-   │
-   └─ Emerging Skills:
-       ├─ MLOps and deployment
-       ├─ Ethical AI
-       └─ Cloud platforms (AWS, Azure, GCP)
-
-2. INDUSTRY ALIGNMENT
-   ├─ Technology Focus: 48% of job market
-   ├─ Cross-Industry: Finance, Healthcare growing
-   ├─ Partnerships: Collaborate with tech companies
-   └─ Projects: Real-world industry problems
-
-3. CAREER GUIDANCE
-   ├─ Salary Expectations: Realistic benchmarks
-   │   ├─ Entry: $85-125k (role dependent)
-   │   ├─ Mid: $98-138k
-   │   └─ Senior: $112-152k
-   │
-   ├─ Career Paths: Multiple routes to success
-   │   ├─ Technical: Data Analyst → Scientist → ML Engineer
-   │   ├─ Business: Analyst → Business Analyst → Manager
-   │   └─ Specialized: Engineer → AI Engineer → Research
-   │
-   └─ Market Reality: Skills matter more than experience
-
-4. PROGRAM DEVELOPMENT
-   ├─ Hands-On Learning: 60% practical, 40% theory
-   ├─ Capstone Projects: Industry-sponsored preferred
-   ├─ Certifications: Cloud, ML frameworks
-   └─ Soft Skills: Communication, business acumen
-
-5. STUDENT OUTCOMES
-   ├─ Placement Support: Target MNC and tech companies
-   ├─ Skill Validation: Portfolio projects, GitHub
-   ├─ Networking: Industry connections, alumni
-   └─ Continuous Learning: Emphasize lifelong learning
+  
